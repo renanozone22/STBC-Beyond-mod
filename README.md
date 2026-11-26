@@ -36,7 +36,7 @@ A new game type, **SIMULATIONS**, in the briefing room, with five battle modes:
 
 The bridge of the Enterprise from the 2009 films onward, in place of the Aegis bridge: helm, tactical, engineering and the captain's chair, three windows with a HUD, red alert lighting and animated screens.
 
-- It turns on by itself at the start of a mission when your ship is the Huxley, Saladin, Raleigh, Newton, Armstrong, Mayflower or Nimitz. With any other ship, the **Home** key turns it on and off on the bridge.
+- It turns on by itself at the start of a mission when your ship is the Huxley, Saladin, Raleigh, Newton, Armstrong, Mayflower or Nimitz. With any other ship.
 - It is the heaviest part of the mod: the first build reads about 400 MB of models and textures, and the screen stays black for a few seconds.
 
 ### Main menu
