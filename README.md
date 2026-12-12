@@ -2,10 +2,18 @@
 
 A mod for **Star Trek Bridge Crew** (PC). It adds new battle modes, Kelvin-era starships, the bridge of the Kelvin Enterprise, a new main menu and many gameplay additions. It is built on [BepInEx 5](https://github.com/BepInEx/BepInEx).
 
-**Version 0.1.0, test version (2026-11-25).** [Download from the Releases page](https://github.com/renanozone22/STBC-Beyond-mod/releases/latest).
+**Version 0.2.0, test version (2026-12-12).** [Download from the Releases page](https://github.com/renanozone22/STBC-Beyond-mod/releases/latest).
 
 > [!WARNING]
 > **Never tested in VR or in multiplayer.** The mod is developed and played on PC, without VR, solo, on the USS Aegis bridge. It may work elsewhere, or it may not. If you try it, in VR, in multiplayer or just on your own PC, I would be very happy to receive your feedback: please [open an issue](https://github.com/renanozone22/STBC-Beyond-mod/issues).
+
+## New in 0.2.0
+
+- **DUEL:** each opponent has its own deadline for the time bonus; the USS Vengeance drops out of warp closer and hits less hard; the opponents scale with your ship's class (escort 0.6 up to battleship 1.35, `[Duel] ClassScale`).
+- **Bridge window:** your own ship's hull no longer turns into a void when you look through the Aegis viewscreen or the Kelvin windows from the side, and space fills the whole window (no more white "projection screen" around it).
+- **Kelvin bridge:** no more test key, it only turns on by itself on the ships listed below; the Newton, Raleigh, Huxley, Saladin and Mayflower no longer show a hole in the middle of the saucer through the windows.
+
+**Updating from 0.1.0:** copy the new package over the old one. Your config file keeps its old values, so to get the new defaults delete `BepInEx\config\com.spacesimulation.mod.cfg` with the game closed (it is created again on the next start).
 
 ## What's new
 
@@ -58,7 +66,7 @@ The station in the main menu now shows the mod's ships docked: the Enterprise re
 
 ## Installation
 
-1. Download `STBC-Beyond-mod_v0.1.0.zip` from the [Releases page](https://github.com/renanozone22/STBC-Beyond-mod/releases/latest) and extract it.
+1. Download `STBC-Beyond-mod_v0.2.0.zip` from the [Releases page](https://github.com/renanozone22/STBC-Beyond-mod/releases/latest) and extract it.
 2. Close the game.
 3. Open the game folder: in Steam, right-click **Star Trek Bridge Crew > Manage > Browse local files**. It is the folder that contains `stbc.exe`.
 4. Copy **everything** inside the package's `Game folder` into it, and accept merging the folders. In the end, next to `stbc.exe` you should have:
@@ -69,7 +77,7 @@ The station in the main menu now shows the mod's ships docked: the Enterprise re
    ```
    Already have BepInEx 5 in this game? Copy only `BepInEx\plugins\SpaceSimulation_Mod` and `BepInEx\patchers\SpaceSimulation_Mod`.
 5. Start the game from Steam as usual. The first start with the mod takes a little longer.
-6. To check that it worked: the briefing room shows **SIMULATIONS** and **FLEET OPS**, and `BepInEx\LogOutput.log` has the line `SpaceSimulation_Mod 0.1.0 carregado` ("loaded").
+6. To check that it worked: the briefing room shows **SIMULATIONS** and **FLEET OPS**, and `BepInEx\LogOutput.log` has the line `SpaceSimulation_Mod 0.2.0 carregado` ("loaded").
 
 The mod's files and folders are named `SpaceSimulation_Mod`, its internal name.
 
