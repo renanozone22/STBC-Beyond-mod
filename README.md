@@ -14,12 +14,12 @@ Items marked *(untested)* are new and have not yet been tried in a real game by 
 - Kelvin bridge damage: sparks, fires, flickering lights, dead screens and breaking panels as the hull drops, like the Aegis bridge.
 - Crew casualties on the Aegis and Kelvin bridges (mod battle modes only), with screams and bodies falling; you can take over a knocked-out officer's station.
 - Aegis DSS: with the tactical officer down, the helm and engineering DSS get a TACTICAL page (phasers, torpedoes, shields).
-- Hull breach on the bridge *(untested)*: rare, at 10% hull or less; crew pulled into space, then an emergency force field and computer warnings.
+- Hull breach on the bridge: rare, at 10% hull or less; crew pulled into space, then an emergency force field and computer warnings.
 - STARBASE ASSAULT reworked: a first defense line with reinforcements, then a Klingon flagship and two warbirds, then the outpost's own weapons.
 - STARBASE ASSAULT: allies now really focus the outpost on order, and the outpost fires its flagship's green Klingon disruptor.
 - The Klingon Warbird is now Klingon (IKS names) in every mode, also as a DUEL opponent and WAVES boss.
 - Klingon Flagship rebalanced: tougher, longer range, 270-degree arc with a blind spot aft *(first tests)*.
-- Kelvin captain's chair: MONITOR button shows the viewscreen modes (target, exterior, magnify) on the right monitor *(untested)*.
+- Kelvin captain's chair: MONITOR button shows the viewscreen modes (target, exterior, magnify) on the right monitor.
 - Kelvin captain's chair: performance fix for the MONITOR button *(untested)*.
 - Computer voice announces allied ships by name: "U.S.S. Newton has arrived" / "has been destroyed" *(untested)*.
 - WAVES distress call packages are named by ship class, e.g. LIGHT CRUISER *(untested)*.
