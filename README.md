@@ -2,18 +2,37 @@
 
 A mod for **Star Trek Bridge Crew** (PC). It adds new battle modes, Kelvin-era starships, the bridge of the Kelvin Enterprise, a new main menu and many gameplay additions. It is built on [BepInEx 5](https://github.com/BepInEx/BepInEx).
 
-**Version 0.2.0, test version (2026-12-12).** [Download from the Releases page](https://github.com/renanozone22/STBC-Beyond-mod/releases/latest).
+**Version 0.3.0, test version (2026-12-13).** [Download from the Releases page](https://github.com/renanozone22/STBC-Beyond-mod/releases/latest).
 
 > [!WARNING]
 > **Never tested in VR or in multiplayer.** The mod is developed and played on PC, without VR, solo, on the USS Aegis bridge. It may work elsewhere, or it may not. If you try it, in VR, in multiplayer or just on your own PC, I would be very happy to receive your feedback: please [open an issue](https://github.com/renanozone22/STBC-Beyond-mod/issues).
+
+## What's new in v0.3.0
+
+Items marked *(untested)* are new and have not yet been tried in a real game by the author.
+
+- Kelvin bridge damage: sparks, fires, flickering lights, dead screens and breaking panels as the hull drops, like the Aegis bridge.
+- Crew casualties on the Aegis and Kelvin bridges (mod battle modes only), with screams and bodies falling; you can take over a knocked-out officer's station.
+- Aegis DSS: with the tactical officer down, the helm and engineering DSS get a TACTICAL page (phasers, torpedoes, shields).
+- Hull breach on the bridge *(untested)*: rare, at 10% hull or less; crew pulled into space, then an emergency force field and computer warnings.
+- STARBASE ASSAULT reworked: a first defense line with reinforcements, then a Klingon flagship and two warbirds, then the outpost's own weapons.
+- STARBASE ASSAULT: allies now really focus the outpost on order, and the outpost fires its flagship's green Klingon disruptor.
+- The Klingon Warbird is now Klingon (IKS names) in every mode, also as a DUEL opponent and WAVES boss.
+- Klingon Flagship rebalanced: tougher, longer range, 270-degree arc with a blind spot aft *(first tests)*.
+- Kelvin captain's chair: MONITOR button shows the viewscreen modes (target, exterior, magnify) on the right monitor *(untested)*.
+- Kelvin captain's chair: performance fix for the MONITOR button *(untested)*.
+- Computer voice announces allied ships by name: "U.S.S. Newton has arrived" / "has been destroyed" *(untested)*.
+- WAVES distress call packages are named by ship class, e.g. LIGHT CRUISER *(untested)*.
+- USS Baldwin shows its own hologram on the map, in engineering and in the briefing room *(untested)*.
+- New sounds in the Sounds folder: crew screams, hull breach wind and the computer voice (credits in CREDITS.md).
+
+**Updating from 0.2.0:** copy the new package over the old one (the new `Sounds` folder must go in too). To get the new defaults, delete `BepInEx\config\com.spacesimulation.mod.cfg` with the game closed (it is created again on the next start).
 
 ## New in 0.2.0
 
 - **DUEL:** each opponent has its own deadline for the time bonus; the USS Vengeance drops out of warp closer and hits less hard; the opponents scale with your ship's class (escort 0.6 up to battleship 1.35, `[Duel] ClassScale`).
 - **Bridge window:** your own ship's hull no longer turns into a void when you look through the Aegis viewscreen or the Kelvin windows from the side, and space fills the whole window (no more white "projection screen" around it).
 - **Kelvin bridge:** no more test key, it only turns on by itself on the ships listed below; the Newton, Raleigh, Huxley, Saladin and Mayflower no longer show a hole in the middle of the saucer through the windows.
-
-**Updating from 0.1.0:** copy the new package over the old one. Your config file keeps its old values, so to get the new defaults delete `BepInEx\config\com.spacesimulation.mod.cfg` with the game closed (it is created again on the next start).
 
 ## What's new
 
@@ -53,6 +72,7 @@ The station in the main menu now shows the mod's ships docked: the Enterprise re
 
 ### Gameplay
 
+- Bridge damage and casualties on both bridges (see New in 0.3.0).
 - Power and repair by ship class, maximum power for phasers and shields, and automatic engineering.
 - Extra orders in the captain's menu (Bravo-Six, Delta-Five), wreckage of destroyed ships, a free camera (**F4**) and a third-person view (**F5**; **Space** exits).
 - **Ongoing Voyages defense missions:** voice lines and music from the game that never played (a Klingon commander, distress calls, allied ships), enemies waiting on arrival, a reinforcing Flagship and fixes for bugs in the original missions.
@@ -66,7 +86,7 @@ The station in the main menu now shows the mod's ships docked: the Enterprise re
 
 ## Installation
 
-1. Download `STBC-Beyond-mod_v0.2.0.zip` from the [Releases page](https://github.com/renanozone22/STBC-Beyond-mod/releases/latest) and extract it.
+1. Download `STBC-Beyond-mod_v0.3.0.zip` from the [Releases page](https://github.com/renanozone22/STBC-Beyond-mod/releases/latest) and extract it.
 2. Close the game.
 3. Open the game folder: in Steam, right-click **Star Trek Bridge Crew > Manage > Browse local files**. It is the folder that contains `stbc.exe`.
 4. Copy **everything** inside the package's `Game folder` into it, and accept merging the folders. In the end, next to `stbc.exe` you should have:
@@ -77,7 +97,7 @@ The station in the main menu now shows the mod's ships docked: the Enterprise re
    ```
    Already have BepInEx 5 in this game? Copy only `BepInEx\plugins\SpaceSimulation_Mod` and `BepInEx\patchers\SpaceSimulation_Mod`.
 5. Start the game from Steam as usual. The first start with the mod takes a little longer.
-6. To check that it worked: the briefing room shows **SIMULATIONS** and **FLEET OPS**, and `BepInEx\LogOutput.log` has the line `SpaceSimulation_Mod 0.2.0 carregado` ("loaded").
+6. To check that it worked: the briefing room shows **SIMULATIONS** and **FLEET OPS**, and `BepInEx\LogOutput.log` has the line `SpaceSimulation_Mod 0.3.0 carregado` ("loaded").
 
 The mod's files and folders are named `SpaceSimulation_Mod`, its internal name.
 

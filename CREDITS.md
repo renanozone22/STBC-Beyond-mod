@@ -39,6 +39,15 @@ Folders `Models\Newton`, `Armstrong`, `Mayflower` and `Veterana`; the Baldwin is
 Made by the mod's author from parts and textures of the game's own ships (Saladin and Huxley), hand-modeled parts and new lettering in the style of the game's decals. The Newton, Armstrong and Mayflower follow the shape of the fan designs by F. Passaro / Meshweaver, and the Nimitz the layout of the Proxima class from Star Trek: Legacy, as reference only: nothing from their models, textures or images was used. What was changed in each one is described in the `README.txt` file in its folder.
 The `Models\Jogo` folder holds the bridge panel silhouette and art for the game's ships (Raleigh, Saladin, Huxley and the TNG versions), taken from the game files.
 
+## Sounds
+
+Folder `Sounds`. What was done to each file is described in the `README.txt` file in its folder.
+
+- `Sounds\Casualty`, male screams: "DAMAGE SOUNDS (Male) - Audio Pack" by VoiceBosch (SoundBiter SFX library), [opengameart.org](https://opengameart.org/content/damage-sounds-male-audio-pack), licensed under [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Only renamed.
+- `Sounds\Casualty`, female screams: "Female Hurt Grunts & Groans" by AuraVoice (published by Nocturnal_Vanguard), [opengameart.org](https://opengameart.org/content/female-hurt-grunts-groans), CC0.
+- `Sounds\Breach`: based on "Strong Wind Blowing" by Flixberry Entertainment, [opengameart.org](https://opengameart.org/content/strong-wind-blowing), licensed under [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/). Converted from MP3 to WAV, trimmed to 20 s and looped.
+- `Sounds\BreachVoice` and `Sounds\ShipVoice` (the ship's computer voice): generated with Microsoft Edge text-to-speech (edge-tts, neural voice en-GB-SoniaNeural) and filtered by the mod's author to sound like a ship's speaker.
+
 ## Star Trek Bridge Crew
 
 Game by Red Storm Entertainment / Ubisoft. The mod uses the installed game (its parts, voice lines and music); apart from the ship parts and textures and the chevron, floor and uniform textures listed above, it ships no game files.
