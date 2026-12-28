@@ -34,9 +34,10 @@ Textures from the game itself, repainted by the mod's author: the illuminated fl
 
 ## Ships built from game parts
 
-Folders `Models\Newton`, `Armstrong`, `Mayflower` and `Veterana`; the Baldwin is built inside the mod's DLL.
+Folders `Models\Newton`, `Armstrong`, `Mayflower`, `Veterana`, `Reliant`, `Proton` and `KobayashiMaru`; the Baldwin is built inside the mod's DLL.
 
-Made by the mod's author from parts and textures of the game's own ships (Saladin and Huxley), hand-modeled parts and new lettering in the style of the game's decals. The Newton, Armstrong and Mayflower follow the shape of the fan designs by F. Passaro / Meshweaver, and the Nimitz the layout of the Proxima class from Star Trek: Legacy, as reference only: nothing from their models, textures or images was used. What was changed in each one is described in the `README.txt` file in its folder.
+Made by the mod's author from parts and textures of the game's own ships (Saladin, Huxley, Aegis, Class J and Kobayashi Maru), hand-modeled parts and new lettering in the style of the game's decals. The Newton, Armstrong and Mayflower follow the shape of the fan designs by F. Passaro / Meshweaver, and the Nimitz the layout of the Proxima class from Star Trek: Legacy, as reference only: nothing from their models, textures or images was used. What was changed in each one is described in the `README.txt` file in its folder.
+The `Models\Shuttle` folder holds the shuttle from the game's main menu, and `Models\Letreiros` the letters and plates used to paint each ship's name and registry (letters from the game's decals and the Bahnschrift font).
 The `Models\Jogo` folder holds the bridge panel silhouette and art for the game's ships (Raleigh, Saladin, Huxley and the TNG versions), taken from the game files.
 
 ## Sounds
